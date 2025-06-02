@@ -23,7 +23,7 @@ SMODS.Joker {
         { x=3, y=1, t=5},
         { x=1, y=2, t=1},
         { x=2, y=2, t=1},
-        { x=2, y=2, t=5},
+        { x=3, y=2, t=5},
       },
       soul_pos = {
         { x=1, y=3, t=1},
@@ -37,9 +37,9 @@ SMODS.Joker {
 ```
 
 ## `macro`
-Alternatively, instead of manually writing out frame sequences, macros can be defined to automatically generate frame sequences via a function. The property `macro` must always take a property `type`, which is a STRING containing the name of the macro. Any further properties are dependent on the macro itself, but all go under `macro`.
+Alternatively, instead of manually writing out frame sequences, [macros](../wiki/Animation-macros) can be defined to automatically generate frame sequences via a function. The property `macro` must always take a property `type`, which is a STRING containing the name of the macro. Any further properties are dependent on the macro itself, but all go under `macro`.
 
-Currently, Ascensio only has the macro "skim".
+Currently, Ascensio only has the macro "[skim](../wiki/Macro---Skim)".
 
 ### Example
 ```lua
